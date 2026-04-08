@@ -1,0 +1,19 @@
+(pgg
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "Emacs interface to various PGP implementations."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (pgg pgg-def pgg-parse pgg-gpg pgg-pgp pgg-pgp5)
+   requires (REQUIRES)
+   type regular
+))
